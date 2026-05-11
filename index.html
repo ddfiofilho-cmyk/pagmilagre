@@ -1,0 +1,2103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sítio Milagre da Vida — Produtos Naturais, Direto do nosso sítio para você</title>
+    <meta name="description" content="Produtos artesanais com leite A2A2 direto do Sítio Milagre da Vida em Santo Antônio de Leverger, Mato Grosso. Queijos premiados nacional e internacionalmente, iogurtes naturais, doce de leite e requeijão.">
+    <meta name="theme-color" content="#0d2a44">
+
+    <link rel="preload" as="image" href="hero-pasture.jpg" fetchpriority="high">
+    <link rel="preload" as="image" href="ludymilla-cow.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+    /* ════════════════════════════════════════════════════════
+       SÍTIO MILAGRE DA VIDA · DESIGN SYSTEM
+       Paleta nascida da imagem hero: céu azul, luz dourada
+       ════════════════════════════════════════════════════════ */
+    :root {
+        /* Sky family — DOMINANT */
+        --sky-50:  #f5fafd;
+        --sky-100: #e7f1f8;
+        --sky-200: #cee2ee;
+        --sky-300: #a8c9dd;
+        --sky-400: #7eb0ce;
+        --sky-500: #4f8db5;
+        --sky-600: #336e96;
+        --sky-700: #1f4e74;
+
+        /* Navy — text/CTA */
+        --navy-700: #1a3b5c;
+        --navy-800: #112a44;
+        --navy-900: #0d2238;
+        --navy-950: #08182a;
+
+        /* Cream / paper */
+        --cream-50:  #ffffff;
+        --cream-100: #fefcf7;
+        --cream-200: #faf6ec;
+        --cream-300: #f3eddb;
+
+        /* Gold — sun warmth accent */
+        --gold-100: #f8e8c8;
+        --gold-300: #ecc382;
+        --gold-500: #c69b4f;
+        --gold-700: #8a6a2f;
+
+        /* Text */
+        --ink-1: #0d2238;
+        --ink-2: #3d556e;
+        --ink-3: #6e8197;
+        --ink-4: #9aaabe;
+
+        /* Type */
+        --serif: 'Cormorant Garamond', Georgia, serif;
+        --sans:  'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+        /* Curves */
+        --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+        --ease-quint:  cubic-bezier(0.22, 1, 0.36, 1);
+        --ease-soft:   cubic-bezier(0.4, 0, 0.2, 1);
+
+        /* Shadow */
+        --sh-sm: 0 2px 12px -4px rgba(13, 34, 56, 0.08);
+        --sh-md: 0 12px 32px -12px rgba(13, 34, 56, 0.18);
+        --sh-lg: 0 24px 60px -16px rgba(13, 34, 56, 0.25);
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    body {
+        font-family: var(--sans);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-1);
+        background: var(--cream-100);
+        overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+    ::selection { background: var(--sky-500); color: white; }
+
+    /* TYPE */
+    .serif { font-family: var(--serif); font-weight: 400; }
+    .italic-serif { font-family: var(--serif); font-style: italic; font-weight: 400; }
+
+    h1, h2, h3 {
+        font-family: var(--serif);
+        font-weight: 400;
+        line-height: 1.05;
+        letter-spacing: -0.01em;
+        color: var(--ink-1);
+    }
+
+    .display-1 {
+        font-family: var(--serif);
+        font-weight: 400;
+        font-size: clamp(2.75rem, 5.5vw, 4.5rem);
+        line-height: 1.05;
+        letter-spacing: -0.015em;
+    }
+    .display-2 {
+        font-family: var(--serif);
+        font-weight: 400;
+        font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+        line-height: 1.08;
+        letter-spacing: -0.012em;
+    }
+    .lead {
+        font-size: 1rem;
+        line-height: 1.7;
+        color: var(--ink-2);
+    }
+
+    .eyebrow {
+        font-family: var(--serif);
+        font-style: italic;
+        font-weight: 400;
+        font-size: 1.1rem;
+        color: var(--sky-600);
+        margin-bottom: 1rem;
+        display: inline-block;
+        position: relative;
+        padding-left: 2rem;
+    }
+    .eyebrow::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 50%;
+        width: 1.25rem;
+        height: 1px;
+        background: var(--sky-500);
+        transform: translateY(-50%);
+    }
+
+    /* CONTAINER */
+    .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
+    .container-wide { width: 100%; max-width: 1480px; margin: 0 auto; padding: 0 2.5rem; }
+
+    @media (max-width: 768px) {
+        .container, .container-wide { padding: 0 1.25rem; }
+    }
+
+    section { position: relative; }
+
+    /* BUTTONS */
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.625rem;
+        padding: 0.95rem 1.75rem;
+        font-family: var(--sans);
+        font-size: 0.875rem;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+        border-radius: 999px;
+        transition: all 0.4s var(--ease-out);
+        cursor: pointer;
+        white-space: nowrap;
+    }
+    .btn-arrow {
+        transition: transform 0.4s var(--ease-out);
+        display: inline-block;
+    }
+    .btn:hover .btn-arrow { transform: translateX(3px); }
+
+    .btn-primary {
+        background: var(--navy-800);
+        color: white;
+    }
+    .btn-primary:hover {
+        background: var(--navy-900);
+        transform: translateY(-2px);
+        box-shadow: var(--sh-md);
+    }
+
+    .btn-outline {
+        background: transparent;
+        color: var(--navy-800);
+        border: 1px solid var(--navy-800);
+    }
+    .btn-outline:hover {
+        background: var(--navy-800);
+        color: white;
+        transform: translateY(-2px);
+    }
+
+    .btn-ghost {
+        background: rgba(255,255,255,0.92);
+        color: var(--navy-800);
+        backdrop-filter: blur(12px);
+    }
+    .btn-ghost:hover {
+        background: white;
+        color: var(--navy-900);
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px -8px rgba(0,0,0,0.25);
+    }
+
+    .btn-whatsapp {
+        background: white;
+        color: var(--navy-800);
+        border: 1px solid rgba(255,255,255,0.4);
+    }
+    .btn-whatsapp:hover {
+        background: var(--navy-800);
+        color: white;
+    }
+
+    /* ════════════════════════════════════════════════════════
+       NAVIGATION
+       ════════════════════════════════════════════════════════ */
+    .nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        padding: 1.5rem 0;
+        transition: all 0.5s var(--ease-out);
+        opacity: 0;
+        animation: fadeNav 1.4s var(--ease-out) 0.4s forwards;
+    }
+    @keyframes fadeNav {
+        to { opacity: 1; }
+    }
+
+    .nav.scrolled {
+        background: rgba(254, 252, 247, 0.85);
+        backdrop-filter: blur(20px) saturate(160%);
+        -webkit-backdrop-filter: blur(20px) saturate(160%);
+        padding: 0.85rem 0;
+        border-bottom: 1px solid rgba(13, 34, 56, 0.06);
+    }
+
+    .nav__inner {
+        max-width: 1480px;
+        margin: 0 auto;
+        padding: 0 2.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+    }
+
+    .nav__logo {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        flex-shrink: 0;
+    }
+    .nav__logo-img {
+        height: 44px;
+        width: auto;
+        filter: brightness(0) invert(1);
+        transition: filter 0.4s var(--ease-out);
+    }
+    .nav.scrolled .nav__logo-img {
+        filter: none;
+    }
+
+    .nav__menu {
+        display: flex;
+        gap: 1.75rem;
+        list-style: none;
+    }
+
+    .nav__link {
+        font-family: var(--sans);
+        font-size: 0.85rem;
+        font-weight: 400;
+        letter-spacing: 0.01em;
+        color: white;
+        position: relative;
+        transition: color 0.4s var(--ease-out);
+        padding: 0.25rem 0;
+    }
+    .nav.scrolled .nav__link { color: var(--navy-800); }
+
+    .nav__link::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: -2px;
+        width: 0;
+        height: 1px;
+        background: currentColor;
+        transition: width 0.4s var(--ease-out);
+    }
+    .nav__link:hover::after { width: 100%; }
+    .nav__link.active::after { width: 100%; }
+
+    .nav__cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        padding: 0.6rem 1.25rem;
+        font-size: 0.85rem;
+        font-weight: 500;
+        background: white;
+        color: var(--navy-800);
+        border-radius: 999px;
+        border: 1px solid white;
+        transition: all 0.4s var(--ease-out);
+        flex-shrink: 0;
+    }
+    .nav__cta:hover {
+        background: transparent;
+        color: white;
+    }
+    .nav.scrolled .nav__cta {
+        background: var(--navy-800);
+        color: white;
+        border-color: var(--navy-800);
+    }
+    .nav.scrolled .nav__cta:hover {
+        background: transparent;
+        color: var(--navy-800);
+    }
+
+    .nav__menu-toggle {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        padding: 0.5rem;
+        z-index: 101;
+    }
+    .nav__menu-toggle span {
+        display: block;
+        width: 22px;
+        height: 1.5px;
+        background: white;
+        transition: all 0.3s ease;
+    }
+    .nav.scrolled .nav__menu-toggle span { background: var(--navy-800); }
+
+    @media (max-width: 1100px) {
+        .nav__menu { gap: 1.25rem; }
+        .nav__link { font-size: 0.8rem; }
+    }
+
+    @media (max-width: 940px) {
+        .nav__menu, .nav__cta { display: none; }
+        .nav__menu-toggle { display: flex; }
+        .nav__inner { padding: 0 1.5rem; }
+        .nav__logo-img { height: 44px; }
+    }
+
+    /* ════════════════════════════════════════════════════════
+       HERO — CINEMATIC
+       ════════════════════════════════════════════════════════ */
+    .hero {
+        position: relative;
+        height: 100vh;
+        height: 100svh;
+        min-height: 700px;
+        overflow: hidden;
+        background: var(--navy-950);
+    }
+
+    .hero__media {
+        position: absolute;
+        inset: -3%;
+        background-image: url('hero-pasture.jpg');
+        background-size: cover;
+        background-position: center 60%;
+        will-change: transform, filter;
+        transform: scale(1.15);
+        filter: blur(30px) brightness(0.5) saturate(0.6);
+        animation:
+            heroReveal 2.8s var(--ease-quint) 0.2s forwards,
+            kenBurns 50s ease-in-out 3s infinite alternate;
+    }
+
+    @keyframes heroReveal {
+        0% {
+            filter: blur(30px) brightness(0.5) saturate(0.6);
+            transform: scale(1.15);
+        }
+        100% {
+            filter: blur(0) brightness(1) saturate(1);
+            transform: scale(1.04);
+        }
+    }
+
+    @keyframes kenBurns {
+        0%   { transform: scale(1.04) translate(0, 0); }
+        50%  { transform: scale(1.07) translate(-1.2%, -0.4%); }
+        100% { transform: scale(1.06) translate(0.8%, 0.6%); }
+    }
+
+    /* Subtle warm color grade */
+    .hero__grade {
+        position: absolute;
+        inset: 0;
+        background:
+            radial-gradient(ellipse 60% 50% at 18% 50%, rgba(245, 210, 154, 0.25) 0%, transparent 65%),
+            linear-gradient(180deg, rgba(80, 140, 180, 0.06) 0%, transparent 25%, transparent 75%, rgba(13, 34, 56, 0.35) 100%);
+        mix-blend-mode: overlay;
+        pointer-events: none;
+        opacity: 0;
+        animation: gradeFade 3s var(--ease-out) 1.5s forwards;
+    }
+    @keyframes gradeFade { to { opacity: 1; } }
+
+    /* Lens flare / sun */
+    .hero__sun {
+        position: absolute;
+        top: 45%;
+        left: 5%;
+        transform: translateY(-50%);
+        width: 60vh;
+        height: 60vh;
+        background: radial-gradient(
+            circle,
+            rgba(255, 230, 180, 0.4) 0%,
+            rgba(255, 220, 170, 0.15) 25%,
+            transparent 55%
+        );
+        pointer-events: none;
+        opacity: 0;
+        filter: blur(35px);
+        mix-blend-mode: screen;
+        animation:
+            gradeFade 4s var(--ease-out) 2.2s forwards,
+            sunBreathe 9s ease-in-out 6s infinite;
+    }
+    @keyframes sunBreathe {
+        0%, 100% { opacity: 0.55; transform: translateY(-50%) scale(1); }
+        50%      { opacity: 0.8;  transform: translateY(-52%) scale(1.04); }
+    }
+
+    /* Vignette */
+    .hero__vignette {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse 100% 80% at center, transparent 50%, rgba(8, 24, 42, 0.3) 100%);
+        pointer-events: none;
+        opacity: 0;
+        animation: gradeFade 3s var(--ease-out) 1.8s forwards;
+    }
+
+    /* Floating particles */
+    .hero__particles {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+        opacity: 0;
+        animation: gradeFade 3s var(--ease-out) 2.8s forwards;
+    }
+
+    .particle {
+        position: absolute;
+        width: 3px;
+        height: 3px;
+        background: radial-gradient(circle, rgba(255, 240, 210, 0.95) 0%, transparent 70%);
+        border-radius: 50%;
+        animation: particleDrift var(--dur, 18s) linear var(--del, 0s) infinite;
+    }
+
+    @keyframes particleDrift {
+        0%   { opacity: 0; transform: translate(0, 100vh) scale(0.4); }
+        8%   { opacity: var(--alpha, 0.7); }
+        92%  { opacity: var(--alpha, 0.7); }
+        100% { opacity: 0; transform: translate(var(--drift, 50px), -10vh) scale(1); }
+    }
+
+    /* Hero grass — wind sway overlay */
+    .hero__grass {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -2px;
+        width: 100%;
+        height: 32%;
+        min-height: 200px;
+        max-height: 340px;
+        pointer-events: none;
+        z-index: 3;
+        opacity: 0;
+        animation:
+            grassFadeIn 2.4s var(--ease-out) 3s forwards,
+            breezeShift 11s ease-in-out 4s infinite alternate;
+    }
+    @keyframes grassFadeIn { to { opacity: 0.68; } }
+    @keyframes breezeShift {
+        0%   { transform: translateX(0); }
+        100% { transform: translateX(6px); }
+    }
+
+    .hero__grass svg { width: 100%; height: 100%; display: block; overflow: visible; }
+
+    .hero__grass .tuft {
+        transform-box: fill-box;
+        transform-origin: 50% 100%;
+        animation: tuftSway var(--dur, 5s) ease-in-out var(--del, 0s) infinite alternate;
+        will-change: transform;
+    }
+    @keyframes tuftSway {
+        0%   { transform: rotate(-4deg) translateX(-1.5px) skewX(-1deg); }
+        100% { transform: rotate(5.5deg) translateX(2.5px) skewX(1.2deg); }
+    }
+
+    /* Wind streaks drifting across the hero */
+    .hero__wind {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+        z-index: 2;
+        opacity: 0;
+        animation: gradeFade 3s var(--ease-out) 3s forwards;
+        mix-blend-mode: screen;
+    }
+    .hero__wind span {
+        position: absolute;
+        left: -30%;
+        height: 1px;
+        width: 30vw;
+        background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.55) 50%, transparent 100%);
+        filter: blur(1.5px);
+        animation: windStreak var(--dur, 9s) linear var(--del, 0s) infinite;
+        top: var(--top, 60%);
+    }
+    @keyframes windStreak {
+        0%   { transform: translateX(0) translateY(0); opacity: 0; }
+        10%  { opacity: var(--alpha, 0.45); }
+        85%  { opacity: var(--alpha, 0.45); }
+        100% { transform: translateX(180vw) translateY(-12px); opacity: 0; }
+    }
+
+    /* Hero content (CTA + scroll) */
+    .hero__content {
+        position: absolute;
+        bottom: 8%;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 5;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        opacity: 0;
+        animation: fadeUp 1.5s var(--ease-out) 3.4s forwards;
+    }
+
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translate(-50%, 30px); }
+        to   { opacity: 1; transform: translate(-50%, 0); }
+    }
+
+    .hero__cta {
+        background: rgba(13, 34, 56, 0.92);
+        color: white;
+        padding: 1.05rem 2.25rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(8px);
+        transition: all 0.5s var(--ease-out);
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
+    }
+    .hero__cta:hover {
+        background: white;
+        color: var(--navy-800);
+        transform: translateY(-2px);
+        box-shadow: 0 16px 40px -12px rgba(0,0,0,0.4);
+    }
+
+    .hero__scroll {
+        width: 44px;
+        height: 44px;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        color: white;
+        cursor: pointer;
+        transition: all 0.4s var(--ease-out);
+        position: relative;
+    }
+    .hero__scroll:hover {
+        background: white;
+        color: var(--navy-800);
+        border-color: white;
+    }
+    .hero__scroll svg {
+        animation: scrollBounce 2.5s ease-in-out infinite;
+    }
+    @keyframes scrollBounce {
+        0%, 100% { transform: translateY(0); }
+        50%      { transform: translateY(3px); }
+    }
+
+    /* Loader */
+    .loader {
+        position: fixed;
+        inset: 0;
+        background: var(--navy-950);
+        z-index: 200;
+        display: grid;
+        place-items: center;
+        opacity: 1;
+        transition: opacity 0.8s var(--ease-out);
+        pointer-events: none;
+    }
+    .loader.hidden { opacity: 0; }
+    .loader__dot {
+        width: 8px;
+        height: 8px;
+        background: var(--gold-300);
+        border-radius: 50%;
+        animation: loaderPulse 1.6s ease-in-out infinite;
+    }
+    @keyframes loaderPulse {
+        0%, 100% { opacity: 0.3; transform: scale(0.8); }
+        50%      { opacity: 1;   transform: scale(1.3); }
+    }
+
+    /* ════════════════════════════════════════════════════════
+       SOBRE O SÍTIO
+       ════════════════════════════════════════════════════════ */
+    .sobre {
+        padding: 8rem 0;
+        background: var(--cream-100);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .sobre__inner {
+        display: grid;
+        grid-template-columns: 1fr 1.05fr;
+        gap: 5rem;
+        align-items: center;
+    }
+
+    @media (max-width: 968px) {
+        .sobre__inner { grid-template-columns: 1fr; gap: 3rem; }
+    }
+
+    .sobre__heading {
+        max-width: 480px;
+    }
+    .sobre__title {
+        font-family: var(--serif);
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 400;
+        line-height: 1.1;
+        color: var(--navy-800);
+        margin-bottom: 2rem;
+        letter-spacing: -0.01em;
+    }
+    .sobre__title em {
+        color: var(--sky-600);
+        font-style: italic;
+        font-weight: 400;
+    }
+
+    .sobre__text p {
+        font-size: 0.975rem;
+        line-height: 1.75;
+        color: var(--ink-2);
+        margin-bottom: 1.25rem;
+    }
+    .sobre__text p:last-child { margin-bottom: 0; }
+    .sobre__text strong { color: var(--ink-1); font-weight: 500; }
+
+    .sobre__cta {
+        margin-top: 2.25rem;
+    }
+
+    .sobre__visual {
+        position: relative;
+        aspect-ratio: 5/4;
+        border-radius: 6px;
+        overflow: hidden;
+        box-shadow: var(--sh-lg);
+    }
+
+    .sobre__visual img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 1.2s var(--ease-out);
+    }
+
+    .sobre__visual:hover img {
+        transform: scale(1.04);
+    }
+
+    /* Stamp overlay */
+    .sobre__stamp {
+        position: absolute;
+        bottom: -2.5rem;
+        left: -2.5rem;
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        background: var(--cream-100);
+        display: grid;
+        place-items: center;
+        box-shadow: var(--sh-md);
+        animation: stampSpin 35s linear infinite;
+    }
+    @keyframes stampSpin { to { transform: rotate(360deg); } }
+
+    .sobre__stamp svg {
+        width: 100%;
+        height: 100%;
+    }
+
+    @media (max-width: 768px) {
+        .sobre__stamp { width: 100px; height: 100px; bottom: -1.5rem; left: -1.5rem; }
+    }
+
+    /* ════════════════════════════════════════════════════════
+       LEITE A2A2
+       ════════════════════════════════════════════════════════ */
+    .a2a2 {
+        padding: 7rem 0;
+        background: linear-gradient(180deg, var(--sky-50) 0%, var(--sky-100) 100%);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .a2a2::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 50%;
+        height: 100%;
+        background: radial-gradient(ellipse at right center, rgba(126, 176, 206, 0.15) 0%, transparent 70%);
+        pointer-events: none;
+    }
+
+    .a2a2__inner {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr 0.85fr;
+        gap: 4rem;
+        align-items: center;
+    }
+
+    @media (max-width: 1100px) {
+        .a2a2__inner { grid-template-columns: 1fr 1fr; gap: 3rem; }
+        .a2a2__visual { display: none; }
+    }
+    @media (max-width: 768px) {
+        .a2a2__inner { grid-template-columns: 1fr; gap: 3rem; }
+    }
+
+    .a2a2__heading .display-2 {
+        margin-bottom: 1.75rem;
+        color: var(--navy-800);
+    }
+    .a2a2__heading .display-2 em {
+        color: var(--sky-600);
+        font-style: italic;
+        font-weight: 400;
+    }
+    .a2a2__heading p {
+        font-size: 0.9375rem;
+        line-height: 1.7;
+        color: var(--ink-2);
+        margin-bottom: 2rem;
+        max-width: 32rem;
+    }
+
+    .a2a2__benefits {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem 2rem;
+    }
+
+    .a2a2__benefit {
+        text-align: center;
+        position: relative;
+    }
+
+    .a2a2__benefit-icon {
+        width: 56px;
+        height: 56px;
+        margin: 0 auto 1.25rem;
+        border-radius: 50%;
+        background: white;
+        display: grid;
+        place-items: center;
+        box-shadow: var(--sh-sm);
+        transition: transform 0.5s var(--ease-out);
+        color: var(--sky-600);
+    }
+    .a2a2__benefit:hover .a2a2__benefit-icon {
+        transform: translateY(-4px);
+    }
+
+    .a2a2__benefit h4 {
+        font-family: var(--serif);
+        font-size: 1.05rem;
+        font-weight: 500;
+        color: var(--navy-800);
+        margin-bottom: 0.4rem;
+        line-height: 1.25;
+    }
+    .a2a2__benefit p {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        color: var(--ink-3);
+        font-family: var(--sans);
+    }
+
+    .a2a2__visual {
+        aspect-ratio: 3/4;
+        border-radius: 12px;
+        background:
+            linear-gradient(135deg, rgba(255, 230, 180, 0.5) 0%, transparent 60%),
+            linear-gradient(180deg, var(--sky-200) 0%, var(--sky-300) 100%);
+        position: relative;
+        overflow: hidden;
+        box-shadow: var(--sh-md);
+        display: grid;
+        place-items: center;
+    }
+
+    .a2a2__bottle {
+        width: 60%;
+        height: 80%;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* SVG bottle stylized */
+    .a2a2__bottle-svg {
+        width: 100%;
+        height: 100%;
+        filter: drop-shadow(0 20px 40px rgba(13, 34, 56, 0.25));
+    }
+
+    /* ════════════════════════════════════════════════════════
+       PRODUTOS
+       ════════════════════════════════════════════════════════ */
+    .produtos {
+        padding: 8rem 0;
+        background: var(--cream-100);
+    }
+
+    .produtos__header {
+        text-align: center;
+        max-width: 720px;
+        margin: 0 auto 4rem;
+    }
+    .produtos__header .eyebrow {
+        padding-left: 0;
+        text-align: center;
+    }
+    .produtos__header .eyebrow::before { display: none; }
+    .produtos__title {
+        color: var(--navy-800);
+    }
+    .produtos__title em {
+        color: var(--sky-600);
+        font-style: italic;
+        font-weight: 400;
+    }
+
+    .produtos__carousel {
+        position: relative;
+        margin: 0 -1rem;
+    }
+
+    .produtos__track {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 1.25rem;
+        padding: 1rem;
+    }
+
+    @media (max-width: 1100px) {
+        .produtos__track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 768px) {
+        .produtos__track {
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+    }
+
+    .produto {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        border: 1px solid rgba(13, 34, 56, 0.06);
+        transition: all 0.5s var(--ease-out);
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .produto:hover {
+        transform: translateY(-6px);
+        box-shadow: var(--sh-lg);
+        border-color: var(--sky-300);
+    }
+
+    .produto__img {
+        aspect-ratio: 1/1;
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, var(--sky-50) 0%, var(--sky-100) 100%);
+        display: grid;
+        place-items: center;
+    }
+
+    .produto__img-inner {
+        width: 100%;
+        height: 100%;
+        display: grid;
+        place-items: center;
+        transition: transform 0.7s var(--ease-out);
+    }
+
+    .produto__img-inner img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .produto:hover .produto__img-inner {
+        transform: scale(1.05);
+    }
+
+    .produto__img svg {
+        width: 60%;
+        height: 60%;
+        filter: drop-shadow(0 12px 24px rgba(13, 34, 56, 0.15));
+    }
+
+    /* Different gradients per product */
+    .produto:nth-child(1) .produto__img { background: linear-gradient(135deg, #e8f3fa 0%, #c5e0ee 100%); }
+    .produto:nth-child(2) .produto__img { background: linear-gradient(135deg, #fdf3e8 0%, #f0d4b3 100%); }
+    .produto:nth-child(3) .produto__img { background: linear-gradient(135deg, #faece0 0%, #e3b893 100%); }
+    .produto:nth-child(4) .produto__img { background: linear-gradient(135deg, #f5f9fb 0%, #d8e6ee 100%); }
+    .produto:nth-child(5) .produto__img { background: linear-gradient(135deg, #faf3e0 0%, #e8d4a0 100%); }
+
+    .produto__body {
+        padding: 1.5rem 1.5rem 1.75rem;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .produto__name {
+        font-family: var(--serif);
+        font-size: 1.35rem;
+        font-weight: 500;
+        color: var(--navy-800);
+        margin-bottom: 0.5rem;
+        line-height: 1.2;
+    }
+
+    .produto__desc {
+        font-size: 0.825rem;
+        line-height: 1.5;
+        color: var(--ink-3);
+        margin-bottom: 1rem;
+        flex: 1;
+    }
+
+    .produto__link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 0.78rem;
+        color: var(--navy-800);
+        font-weight: 500;
+        margin-top: auto;
+        padding-top: 0.75rem;
+        border-top: 1px solid rgba(13, 34, 56, 0.06);
+        gap: 0.5rem;
+        transition: color 0.3s var(--ease-out);
+    }
+    .produto__link svg {
+        width: 28px;
+        height: 28px;
+        border: 1px solid rgba(13, 34, 56, 0.15);
+        border-radius: 50%;
+        padding: 7px;
+        transition: all 0.4s var(--ease-out);
+    }
+    .produto:hover .produto__link svg {
+        background: var(--navy-800);
+        color: white;
+        border-color: var(--navy-800);
+        transform: translateX(2px);
+    }
+
+    .produtos__center {
+        text-align: center;
+        margin-top: 3rem;
+    }
+
+    .produtos__nav {
+        display: none;
+    }
+
+    /* ════════════════════════════════════════════════════════
+       RECONHECIMENTO — Timeline
+       ════════════════════════════════════════════════════════ */
+    .reconhecimento {
+        padding: 7rem 0;
+        background: linear-gradient(180deg, var(--sky-100) 0%, var(--sky-50) 100%);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .reconhecimento__header {
+        max-width: 720px;
+        margin: 0 auto 5rem;
+        text-align: center;
+    }
+    .reconhecimento__header .eyebrow {
+        padding-left: 0;
+    }
+    .reconhecimento__header .eyebrow::before { display: none; }
+    .reconhecimento__title {
+        color: var(--navy-800);
+    }
+    .reconhecimento__title em {
+        color: var(--sky-600);
+        font-style: italic;
+        font-weight: 400;
+    }
+
+    .timeline {
+        position: relative;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 2rem;
+    }
+
+    .timeline__line {
+        position: absolute;
+        top: 75px;
+        left: 8%;
+        right: 8%;
+        height: 1px;
+        background-image: linear-gradient(90deg, var(--sky-400) 50%, transparent 50%);
+        background-size: 8px 1px;
+        background-repeat: repeat-x;
+        z-index: 0;
+    }
+
+    .timeline__items {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1.5rem;
+        position: relative;
+        z-index: 1;
+    }
+
+    @media (max-width: 1100px) {
+        .timeline__items { grid-template-columns: repeat(3, 1fr); }
+        .timeline__line { display: none; }
+    }
+    @media (max-width: 700px) {
+        .timeline__items { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+        .timeline__items { grid-template-columns: 1fr; gap: 2rem; }
+    }
+
+    .timeline__item {
+        text-align: center;
+        position: relative;
+    }
+
+    .timeline__circle {
+        width: 150px;
+        height: 150px;
+        margin: 0 auto 1.5rem;
+        border-radius: 50%;
+        overflow: hidden;
+        box-shadow: var(--sh-md);
+        position: relative;
+        background: var(--sky-200);
+        transition: transform 0.5s var(--ease-out);
+        border: 6px solid white;
+    }
+    .timeline__item:hover .timeline__circle {
+        transform: scale(1.05);
+    }
+
+    .timeline__circle svg,
+    .timeline__circle img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .timeline__name {
+        font-family: var(--serif);
+        font-size: 1.15rem;
+        font-weight: 500;
+        color: var(--navy-800);
+        margin-bottom: 0.4rem;
+        line-height: 1.2;
+    }
+
+    .timeline__desc {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        color: var(--ink-3);
+    }
+
+    .timeline__cta {
+        text-align: center;
+        margin-top: 4rem;
+    }
+
+    /* ════════════════════════════════════════════════════════
+       COMO ENCONTRAR
+       ════════════════════════════════════════════════════════ */
+    .encontrar {
+        padding: 7rem 0;
+        background: linear-gradient(180deg, var(--sky-50) 0%, var(--sky-100) 100%);
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Subtle mountain illustration at bottom */
+    .encontrar::before {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 120px;
+        background: linear-gradient(180deg, transparent 0%, rgba(31, 78, 116, 0.04) 100%);
+        background-image:
+            url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='xMidYEnd slice'%3E%3Cpath fill='%23e7f1f8' fill-opacity='0.7' d='M0,80L80,75C160,70,320,60,480,55C640,50,800,50,960,60C1120,70,1280,90,1360,100L1440,110L1440,120L0,120Z'/%3E%3C/svg%3E");
+        background-size: cover;
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        pointer-events: none;
+    }
+
+    .encontrar__inner {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr;
+        gap: 4rem;
+        align-items: start;
+        position: relative;
+        z-index: 1;
+    }
+
+    @media (max-width: 968px) {
+        .encontrar__inner { grid-template-columns: 1fr; gap: 2rem; }
+    }
+
+    .encontrar__heading .display-2 {
+        color: var(--navy-800);
+    }
+    .encontrar__heading .display-2 em {
+        color: var(--sky-600);
+        font-style: italic;
+        font-weight: 400;
+    }
+
+    .encontrar__cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    @media (max-width: 768px) {
+        .encontrar__cards { grid-template-columns: 1fr; }
+    }
+
+    .ponto {
+        background: white;
+        border-radius: 12px;
+        padding: 2rem 1.75rem;
+        border: 1px solid rgba(13, 34, 56, 0.06);
+        transition: all 0.5s var(--ease-out);
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        height: 100%;
+    }
+    .ponto:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--sh-md);
+        border-color: var(--sky-300);
+    }
+
+    .ponto__icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: var(--sky-100);
+        color: var(--sky-700);
+        display: grid;
+        place-items: center;
+        flex-shrink: 0;
+    }
+    .ponto__title {
+        font-family: var(--serif);
+        font-size: 1.2rem;
+        font-weight: 500;
+        color: var(--navy-800);
+        line-height: 1.2;
+    }
+    .ponto__desc {
+        font-size: 0.825rem;
+        line-height: 1.55;
+        color: var(--ink-3);
+        flex: 1;
+    }
+    .ponto__btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.7rem 1.1rem;
+        background: var(--navy-800);
+        color: white;
+        border-radius: 999px;
+        font-size: 0.78rem;
+        font-weight: 500;
+        transition: all 0.3s var(--ease-out);
+        align-self: flex-start;
+    }
+    .ponto__btn:hover {
+        background: var(--navy-900);
+        gap: 0.6rem;
+    }
+
+    /* ════════════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════════════ */
+    .footer {
+        background: var(--navy-900);
+        color: rgba(255, 255, 255, 0.7);
+        padding: 4rem 0 2rem;
+        position: relative;
+    }
+
+    .footer__inner {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 1fr 1fr 1.4fr;
+        gap: 3rem;
+        align-items: start;
+    }
+
+    @media (max-width: 968px) {
+        .footer__inner { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+    }
+    @media (max-width: 580px) {
+        .footer__inner { grid-template-columns: 1fr; }
+    }
+
+    .footer__logo img {
+        height: 90px;
+        width: auto;
+        filter: brightness(0) invert(1);
+        opacity: 0.95;
+    }
+
+    .footer h4 {
+        font-family: var(--serif);
+        font-size: 1.05rem;
+        color: white;
+        margin-bottom: 1rem;
+        font-weight: 500;
+    }
+
+    .footer__links {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .footer__links a {
+        font-size: 0.85rem;
+        color: rgba(255,255,255,0.7);
+        transition: color 0.3s ease;
+    }
+    .footer__links a:hover { color: white; }
+
+    .footer__atendimento p {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        color: rgba(255,255,255,0.7);
+        margin-bottom: 0.6rem;
+    }
+    .footer__atendimento p strong {
+        color: white;
+        font-weight: 500;
+    }
+
+    .footer__social {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+    }
+    .footer__social a {
+        width: 36px;
+        height: 36px;
+        border: 1px solid rgba(255,255,255,0.2);
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        color: rgba(255,255,255,0.7);
+        transition: all 0.3s ease;
+    }
+    .footer__social a:hover {
+        background: white;
+        color: var(--navy-900);
+        border-color: white;
+    }
+
+    .footer__tagline {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 0.95rem;
+        line-height: 1.5;
+        color: rgba(255,255,255,0.85);
+    }
+    .footer__tagline-mark {
+        margin-top: 0.6rem;
+        font-family: var(--serif);
+        color: var(--gold-300);
+        font-size: 1.3rem;
+    }
+
+    .footer__bottom {
+        margin-top: 3rem;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        font-size: 0.75rem;
+        color: rgba(255,255,255,0.5);
+        text-align: center;
+    }
+
+    /* ════════════════════════════════════════════════════════
+       SCROLL REVEAL
+       ════════════════════════════════════════════════════════ */
+    .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition:
+            opacity 1.1s var(--ease-out),
+            transform 1.1s var(--ease-out);
+    }
+    .reveal.in {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    .reveal-d-1 { transition-delay: 0.08s; }
+    .reveal-d-2 { transition-delay: 0.16s; }
+    .reveal-d-3 { transition-delay: 0.24s; }
+    .reveal-d-4 { transition-delay: 0.32s; }
+    .reveal-d-5 { transition-delay: 0.40s; }
+    .reveal-d-6 { transition-delay: 0.48s; }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+            animation-duration: 0.01ms !important;
+            transition-duration: 0.01ms !important;
+        }
+        .hero__media { filter: none !important; transform: scale(1) !important; }
+    }
+
+    /* Mobile menu drawer */
+    .mobile-menu {
+        position: fixed;
+        inset: 0;
+        background: var(--navy-900);
+        z-index: 99;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.4s var(--ease-out);
+    }
+    .mobile-menu.open {
+        opacity: 1;
+        pointer-events: auto;
+    }
+    .mobile-menu ul {
+        list-style: none;
+        text-align: center;
+    }
+    .mobile-menu li { margin-bottom: 1.5rem; }
+    .mobile-menu a {
+        font-family: var(--serif);
+        font-size: 2rem;
+        color: white;
+        font-weight: 400;
+    }
+    .mobile-menu a em { color: var(--sky-300); font-style: italic; }
+    </style>
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+    <div class="loader__dot"></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════
+     NAV
+     ════════════════════════════════════════════════════════ -->
+<nav class="nav" id="nav">
+    <div class="nav__inner">
+        <a href="#top" class="nav__logo" aria-label="Sítio Milagre da Vida">
+            <img src="logo-clean.png" alt="Sítio Milagre da Vida" class="nav__logo-img">
+        </a>
+
+        <ul class="nav__menu">
+            <li><a href="#top" class="nav__link active">Início</a></li>
+            <li><a href="#sobre" class="nav__link">Sobre o Sítio</a></li>
+            <li><a href="#produtos" class="nav__link">Produtos</a></li>
+            <li><a href="#a2a2" class="nav__link">Nosso Leite A2A2</a></li>
+            <li><a href="#reconhecimento" class="nav__link">Reconhecimento</a></li>
+            <li><a href="#encontrar" class="nav__link">Onde Encontrar</a></li>
+            <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+
+        <a href="https://wa.me/5565999407734" target="_blank" rel="noopener" class="nav__cta">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Fale no WhatsApp
+        </a>
+
+        <button class="nav__menu-toggle" id="navToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="#top">Início</a></li>
+        <li><a href="#sobre">Sobre o <em>Sítio</em></a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#a2a2"><em>A2A2</em></a></li>
+        <li><a href="#reconhecimento">Reconhecimento</a></li>
+        <li><a href="#encontrar">Encontrar</a></li>
+        <li><a href="https://wa.me/5565999407734" target="_blank">WhatsApp</a></li>
+    </ul>
+</div>
+
+<!-- ════════════════════════════════════════════════════════
+     HERO
+     ════════════════════════════════════════════════════════ -->
+<section class="hero" id="top">
+    <div class="hero__media" id="heroMedia"></div>
+    <div class="hero__sun"></div>
+    <div class="hero__grade"></div>
+    <div class="hero__vignette"></div>
+    <div class="hero__particles" id="particles"></div>
+    <div class="hero__wind" id="heroWind"></div>
+
+    <svg class="hero__grass" id="heroGrass" viewBox="0 0 1920 220" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+            <linearGradient id="grassGrad" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0"    stop-color="#0a2614" stop-opacity="0"/>
+                <stop offset="0.45" stop-color="#0a2614" stop-opacity="0.65"/>
+                <stop offset="1"    stop-color="#051a0c" stop-opacity="0.95"/>
+            </linearGradient>
+        </defs>
+        <g id="grassGroup" fill="url(#grassGrad)"></g>
+    </svg>
+
+    <div class="hero__content">
+        <a href="#produtos" class="hero__cta">
+            Conheça nossos produtos
+        </a>
+        <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+            </svg>
+        </a>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     SOBRE O SÍTIO
+     ════════════════════════════════════════════════════════ -->
+<section class="sobre" id="sobre">
+    <div class="container">
+        <div class="sobre__inner">
+            <div class="sobre__heading reveal">
+                <span class="eyebrow">Sobre o Sítio</span>
+                <h2 class="sobre__title">Tradição, cuidado<br><em>e amor pela natureza</em></h2>
+                <div class="sobre__text">
+                    <p>O Sítio Milagre da Vida nasceu do sonho de <strong>Ludymilla Caramori</strong> e <strong>Fernando Freitas</strong> de produzir alimentos verdadeiros, com respeito à natureza, aos animais e às pessoas.</p>
+                    <p>Aqui, cada detalhe importa: o cuidado com o rebanho, o manejo responsável e a produção artesanal resultam em produtos naturais, puros e cheios de vida.</p>
+                    <p>Mais que alimentos, entregamos saúde, bem-estar e confiança para sua família.</p>
+                </div>
+                <div class="sobre__cta">
+                    <a href="#a2a2" class="btn btn-outline">
+                        Nossa história completa
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="sobre__visual reveal reveal-d-2">
+                <img src="ludymilla-cow.jpg" alt="Ludymilla com a vaca no pasto durante o nascer do sol" loading="lazy">
+
+                <div class="sobre__stamp" aria-hidden="true">
+                    <svg viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <path id="stampCircle" d="M 65, 65 m -45, 0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0"/>
+                        </defs>
+                        <circle cx="65" cy="65" r="55" fill="none" stroke="#1a3b5c" stroke-width="0.5" opacity="0.4"/>
+                        <text font-family="Cormorant Garamond" font-size="9.5" font-weight="500" letter-spacing="2" fill="#1a3b5c">
+                            <textPath href="#stampCircle" startOffset="0%">PRODUÇÃO ARTESANAL · DESDE 2023 ·</textPath>
+                        </text>
+                        <g transform="translate(65, 65)">
+                            <path d="M -8 -2 Q -6 -10 0 -10 Q 6 -10 8 -2 M -5 -2 Q -3 -7 0 -7 Q 3 -7 5 -2 M 0 -10 L 0 -2 M -3 2 L 3 2" fill="none" stroke="#1a3b5c" stroke-width="1" stroke-linecap="round"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     LEITE A2A2
+     ════════════════════════════════════════════════════════ -->
+<section class="a2a2" id="a2a2">
+    <div class="container">
+        <div class="a2a2__inner">
+            <div class="a2a2__heading reveal">
+                <span class="eyebrow">Nosso diferencial</span>
+                <h2 class="display-2">Leite A2A2:<br>mais leve, mais natural,<br><em>mais para você.</em></h2>
+                <p>Nosso leite é do tipo A2A2, produzido apenas por vacas selecionadas que produzem naturalmente a proteína A2, trazendo mais conforto na digestão e uma experiência alimentar mais leve.</p>
+                <a href="#reconhecimento" class="btn btn-outline">
+                    Entenda a diferença
+                    <span class="btn-arrow">→</span>
+                </a>
+            </div>
+
+            <div class="a2a2__benefits reveal reveal-d-2">
+                <div class="a2a2__benefit">
+                    <div class="a2a2__benefit-icon">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 8c0-1 1-2 2-2 1 0 1 1 2 1 1 0 2-1 4-1s3 1 4 1c1 0 1-1 2-1 1 0 2 1 2 2 0 3-2 5-2 8 0 2 1 3 1 4H4c0-1 1-2 1-4 0-3-2-5-2-8z"/>
+                            <circle cx="9" cy="11" r="0.8" fill="currentColor"/>
+                            <circle cx="15" cy="11" r="0.8" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h4>Apenas vacas A2A2</h4>
+                    <p>Genética selecionada com cuidado</p>
+                </div>
+
+                <div class="a2a2__benefit">
+                    <div class="a2a2__benefit-icon">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 4c-3 0-6 3-6 6 0 4 3 5 4 7 1 2 0 3 0 3M14 4c2 0 4 2 4 4 0 3-3 4-3 6"/>
+                            <path d="M5 18c0-2 2-3 3-3"/>
+                        </svg>
+                    </div>
+                    <h4>Mais leve</h4>
+                    <p>Maior tolerância e melhor digestibilidade</p>
+                </div>
+
+                <div class="a2a2__benefit">
+                    <div class="a2a2__benefit-icon">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2C7 7 7 13 12 22c5-9 5-15 0-20z"/>
+                            <path d="M12 5v14"/>
+                        </svg>
+                    </div>
+                    <h4>100% Natural</h4>
+                    <p>Sem aditivos, sem conservantes</p>
+                </div>
+
+                <div class="a2a2__benefit">
+                    <div class="a2a2__benefit-icon">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h4>Mais saúde</h4>
+                    <p>Mais bem-estar para você e sua família</p>
+                </div>
+            </div>
+
+            <div class="a2a2__visual reveal reveal-d-3">
+                <img src="produtos-lineup.jpg" alt="Linha completa de produtos do Sítio Milagre da Vida - Leite A2A2, Iogurte Natural, Doce de Leite, Requeijão e Queijos" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;">
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     PRODUTOS
+     ════════════════════════════════════════════════════════ -->
+<section class="produtos" id="produtos">
+    <div class="container">
+        <div class="produtos__header reveal">
+            <span class="eyebrow">Nossos Produtos</span>
+            <h2 class="display-1 produtos__title">Alimentos verdadeiros<br><em>como antigamente</em></h2>
+        </div>
+
+        <div class="produtos__carousel">
+            <div class="produtos__track">
+
+                <article class="produto reveal reveal-d-1">
+                    <div class="produto__img"><div class="produto__img-inner">
+                        <img src="produto-leite.jpg" alt="Leite A2A2 do Sítio Milagre da Vida" loading="lazy">
+                    </div></div>
+                    <div class="produto__body">
+                        <h3 class="produto__name">Leite A2A2</h3>
+                        <p class="produto__desc">Puro, fresco e naturalmente mais leve.</p>
+                        <a href="#encontrar" class="produto__link">
+                            <span>Saiba mais</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="produto reveal reveal-d-2">
+                    <div class="produto__img"><div class="produto__img-inner">
+                        <img src="produto-iogurte.jpg" alt="Iogurte Natural do Sítio Milagre da Vida" loading="lazy">
+                    </div></div>
+                    <div class="produto__body">
+                        <h3 class="produto__name">Iogurtes Naturais</h3>
+                        <p class="produto__desc">Cremosos, saudáveis e feitos com leite A2A2.</p>
+                        <a href="#encontrar" class="produto__link">
+                            <span>Saiba mais</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="produto reveal reveal-d-3">
+                    <div class="produto__img"><div class="produto__img-inner">
+                        <img src="produto-doce.jpg" alt="Doce de Leite Artesanal do Sítio Milagre da Vida" loading="lazy">
+                    </div></div>
+                    <div class="produto__body">
+                        <h3 class="produto__name">Doce de Leite</h3>
+                        <p class="produto__desc">Feito lentamente, com leite A2A2 e muito carinho.</p>
+                        <a href="#encontrar" class="produto__link">
+                            <span>Saiba mais</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="produto reveal reveal-d-4">
+                    <div class="produto__img"><div class="produto__img-inner">
+                        <img src="produto-requeijao.jpg" alt="Requeijão Cremoso do Sítio Milagre da Vida" loading="lazy">
+                    </div></div>
+                    <div class="produto__body">
+                        <h3 class="produto__name">Requeijão</h3>
+                        <p class="produto__desc">Sabor suave e textura que derrete na boca.</p>
+                        <a href="#encontrar" class="produto__link">
+                            <span>Saiba mais</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="produto reveal reveal-d-5">
+                    <div class="produto__img"><div class="produto__img-inner">
+                        <img src="produto-queijo1.jpg" alt="Queijos Artesanais Premiados do Sítio Milagre da Vida" loading="lazy">
+                    </div></div>
+                    <div class="produto__body">
+                        <h3 class="produto__name">Queijos Artesanais</h3>
+                        <p class="produto__desc">Premiados com tradição, qualidade e amor.</p>
+                        <a href="#encontrar" class="produto__link">
+                            <span>Saiba mais</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+        <div class="produtos__center reveal">
+            <a href="https://wa.me/5565999407734" target="_blank" rel="noopener" class="btn btn-primary">
+                Ver todos os produtos
+                <span class="btn-arrow">→</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     RECONHECIMENTO
+     ════════════════════════════════════════════════════════ -->
+<section class="reconhecimento" id="reconhecimento">
+    <div class="container">
+        <div class="reconhecimento__header reveal">
+            <span class="eyebrow">Reconhecimento</span>
+            <h2 class="display-1 reconhecimento__title">Onde já <em>estivemos</em></h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline__line"></div>
+
+            <div class="timeline__items">
+
+                <div class="timeline__item reveal reveal-d-1">
+                    <div class="timeline__circle">
+                        <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=600&q=80&auto=format&fit=crop" alt="Feira agropecuária com produtos artesanais" loading="lazy">
+                    </div>
+                    <h4 class="timeline__name">Feiras e Eventos</h4>
+                    <p class="timeline__desc">Participação em diversas feiras agropecuárias e gastronômicas em Mato Grosso.</p>
+                </div>
+
+                <div class="timeline__item reveal reveal-d-2">
+                    <div class="timeline__circle">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80&auto=format&fit=crop" alt="Estande na Feira Internacional de Turismo do Pantanal" loading="lazy">
+                    </div>
+                    <h4 class="timeline__name">FIT Pantanal<br>Cuiabá - MT</h4>
+                    <p class="timeline__desc">Expositora na Feira Internacional de Turismo do Pantanal.</p>
+                </div>
+
+                <div class="timeline__item reveal reveal-d-3">
+                    <div class="timeline__circle">
+                        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=700&h=700&q=85&auto=format&fit=crop" alt="Torre Eiffel, Paris - França" loading="lazy" style="object-position: center center; object-fit: cover;">
+                    </div>
+                    <h4 class="timeline__name">França</h4>
+                    <p class="timeline__desc">Representando o Brasil em eventos e conexões internacionais.</p>
+                </div>
+
+                <div class="timeline__item reveal reveal-d-4">
+                    <div class="timeline__circle">
+                        <img src="premio-v2.jpg" alt="Premiação ExpoQueijo Brasil 2024 - Trufa Ouro e Alavanca Bronze" loading="lazy" style="object-position: center; object-fit: cover;">
+                    </div>
+                    <h4 class="timeline__name">Prêmios e Destaques</h4>
+                    <p class="timeline__desc">Reconhecimento pela qualidade, sabor e produção artesanal.</p>
+                </div>
+
+                <div class="timeline__item reveal reveal-d-5">
+                    <div class="timeline__circle">
+                        <img src="https://images.unsplash.com/photo-1504465039710-0f49c0a47eb7?w=700&h=700&q=85&auto=format&fit=crop" alt="Matérias jornalísticas e reportagens" loading="lazy" style="object-position: center; object-fit: cover;">
+                    </div>
+                    <h4 class="timeline__name">Mídia e Reportagens</h4>
+                    <p class="timeline__desc">Matérias especiais que contam nossa história e missão.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="timeline__cta reveal">
+            <a href="#encontrar" class="btn btn-outline">
+                Ver nossa jornada completa
+                <span class="btn-arrow">→</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     COMO ENCONTRAR
+     ════════════════════════════════════════════════════════ -->
+<section class="encontrar" id="encontrar">
+    <div class="container">
+        <div class="encontrar__inner">
+            <div class="encontrar__heading reveal">
+                <span class="eyebrow">Onde encontrar</span>
+                <h2 class="display-2">Como encontrar<br><em>nossos produtos</em></h2>
+            </div>
+
+            <div class="encontrar__cards">
+                <div class="ponto reveal reveal-d-1">
+                    <div class="ponto__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="ponto__title">Fale no WhatsApp</h3>
+                    <p class="ponto__desc">Tire dúvidas e faça seu pedido diretamente conosco.</p>
+                    <a href="https://wa.me/5565999407734" target="_blank" rel="noopener" class="ponto__btn">
+                        Chamar agora
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+
+                <div class="ponto reveal reveal-d-2">
+                    <div class="ponto__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"/>
+                            <circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="ponto__title">BigLar</h3>
+                    <p class="ponto__desc">Encontre nossos produtos no BigLar mais próximo de você.</p>
+                    <a href="https://wa.me/5565999407734?text=Olá! Gostaria de saber em qual unidade do BigLar encontro os produtos." target="_blank" rel="noopener" class="ponto__btn">
+                        Ver unidades
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+
+                <div class="ponto reveal reveal-d-3">
+                    <div class="ponto__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="ponto__title">Outros pontos de venda</h3>
+                    <p class="ponto__desc">Disponíveis em supermercados, empórios e feiras da região.</p>
+                    <a href="https://wa.me/5565999407734?text=Olá! Gostaria de saber sobre outros pontos de venda." target="_blank" rel="noopener" class="ponto__btn">
+                        Ver pontos de venda
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════════════════════════ -->
+<footer class="footer" id="contato">
+    <div class="container">
+        <div class="footer__inner">
+            <div class="footer__logo">
+                <img src="logo-clean.png" alt="Sítio Milagre da Vida">
+            </div>
+
+            <div>
+                <h4>Navegação</h4>
+                <ul class="footer__links">
+                    <li><a href="#top">Início</a></li>
+                    <li><a href="#sobre">Sobre o Sítio</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#a2a2">Nosso Leite A2A2</a></li>
+                    <li><a href="#reconhecimento">Reconhecimento</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__atendimento">
+                <h4>Atendimento</h4>
+                <p>📞 65 99940-7734</p>
+                <p><strong>Cuiabá - MT</strong></p>
+                <p>Brasil</p>
+            </div>
+
+            <div>
+                <h4>Siga-nos</h4>
+                <div class="footer__social">
+                    <a href="https://instagram.com/sitiomilagredavida" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/5565999407734" target="_blank" rel="noopener" aria-label="WhatsApp">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <p class="footer__tagline">
+                    Produzido com amor,<br>
+                    direto do nosso sítio<br>
+                    para sua mesa.
+                </p>
+                <div class="footer__tagline-mark">~</div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            © 2026 Sítio Milagre da Vida. Todos os direitos reservados.
+        </div>
+    </div>
+</footer>
+
+<script>
+(function () {
+    'use strict';
+
+    /* ──────────────────────────────────────────
+       LOADER
+       ────────────────────────────────────────── */
+    const loader = document.getElementById('loader');
+    const heroImg = new Image();
+    heroImg.src = 'hero-pasture.jpg';
+    const hideLoader = () => {
+        loader.classList.add('hidden');
+        setTimeout(() => loader.style.display = 'none', 800);
+    };
+    if (heroImg.complete) hideLoader();
+    else {
+        heroImg.onload = hideLoader;
+        heroImg.onerror = hideLoader;
+        setTimeout(hideLoader, 1800);
+    }
+
+    /* ──────────────────────────────────────────
+       PARTICLES
+       ────────────────────────────────────────── */
+    const particles = document.getElementById('particles');
+    const numP = window.innerWidth > 768 ? 30 : 16;
+    for (let i = 0; i < numP; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle';
+        const sz = 1.5 + Math.random() * 4;
+        p.style.width = sz + 'px';
+        p.style.height = sz + 'px';
+        p.style.left = (Math.random() * 100) + '%';
+        p.style.bottom = '-3%';
+        p.style.setProperty('--dur', (14 + Math.random() * 18) + 's');
+        p.style.setProperty('--del', (Math.random() * 22) + 's');
+        p.style.setProperty('--drift', ((Math.random() - 0.5) * 120) + 'px');
+        p.style.setProperty('--alpha', (0.45 + Math.random() * 0.5).toString());
+        particles.appendChild(p);
+    }
+
+    /* ──────────────────────────────────────────
+       HERO GRASS — generate swaying tufts
+       ────────────────────────────────────────── */
+    const grassGroup = document.getElementById('grassGroup');
+    const SVGNS = 'http://www.w3.org/2000/svg';
+    /* Wind streaks */
+    const heroWind = document.getElementById('heroWind');
+    if (heroWind) {
+        const numW = window.innerWidth > 768 ? 6 : 3;
+        for (let i = 0; i < numW; i++) {
+            const s = document.createElement('span');
+            s.style.setProperty('--top', (45 + Math.random() * 35).toFixed(1) + '%');
+            s.style.setProperty('--dur', (7 + Math.random() * 6).toFixed(1) + 's');
+            s.style.setProperty('--del', (i * 1.6 + Math.random() * 2).toFixed(1) + 's');
+            s.style.setProperty('--alpha', (0.25 + Math.random() * 0.35).toFixed(2));
+            heroWind.appendChild(s);
+        }
+    }
+    const tuftCount = window.innerWidth > 768 ? 22 : 12;
+    for (let t = 0; t < tuftCount; t++) {
+        const x = 30 + (1860 / tuftCount) * t + (Math.random() - 0.5) * 60;
+        const g = document.createElementNS(SVGNS, 'g');
+        g.setAttribute('class', 'tuft');
+        g.setAttribute('transform', `translate(${x.toFixed(1)}, 0)`);
+        g.style.setProperty('--dur', (4.5 + Math.random() * 3.2).toFixed(2) + 's');
+        g.style.setProperty('--del', (Math.random() * 3).toFixed(2) + 's');
+        const blades = 4 + Math.floor(Math.random() * 4);
+        for (let b = 0; b < blades; b++) {
+            const offset = (b - blades / 2) * (3 + Math.random() * 2);
+            const h = 55 + Math.random() * 95;
+            const w = 0.9 + Math.random() * 1.5;
+            const tipDrift = (Math.random() - 0.5) * 4;
+            const top = 220 - h;
+            const path = document.createElementNS(SVGNS, 'path');
+            path.setAttribute('d',
+                `M ${(offset - w).toFixed(2)},220 ` +
+                `Q ${(offset - w*0.3 + tipDrift*0.5).toFixed(2)},${(220 - h*0.55).toFixed(2)} ` +
+                  `${(offset + tipDrift).toFixed(2)},${top.toFixed(2)} ` +
+                `Q ${(offset + w*0.3 + tipDrift*0.5).toFixed(2)},${(220 - h*0.55).toFixed(2)} ` +
+                  `${(offset + w).toFixed(2)},220 Z`);
+            g.appendChild(path);
+        }
+        grassGroup.appendChild(g);
+    }
+
+    /* ──────────────────────────────────────────
+       NAV SCROLL
+       ────────────────────────────────────────── */
+    const nav = document.getElementById('nav');
+    const navLinks = document.querySelectorAll('.nav__link');
+    const sections = ['top', 'sobre', 'produtos', 'a2a2', 'reconhecimento', 'encontrar', 'contato'];
+
+    const onScroll = () => {
+        if (window.pageYOffset > 60) nav.classList.add('scrolled');
+        else nav.classList.remove('scrolled');
+
+        // Active link tracking
+        let current = 'top';
+        for (const id of sections) {
+            const el = document.getElementById(id);
+            if (el && el.getBoundingClientRect().top <= 120) {
+                current = id;
+            }
+        }
+        navLinks.forEach(l => {
+            l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+        });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    /* ──────────────────────────────────────────
+       MOBILE MENU
+       ────────────────────────────────────────── */
+    const navToggle = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (navToggle) {
+        navToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('open');
+        });
+        mobileMenu.querySelectorAll('a').forEach(a => {
+            a.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        });
+    }
+
+    /* ──────────────────────────────────────────
+       REVEAL ON SCROLL
+       ────────────────────────────────────────── */
+    const reveals = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+            if (e.isIntersecting) {
+                e.target.classList.add('in');
+                io.unobserve(e.target);
+            }
+        });
+    }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+    reveals.forEach(el => io.observe(el));
+
+    /* ──────────────────────────────────────────
+       HERO PARALLAX (desktop only)
+       ────────────────────────────────────────── */
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isDesktop = window.matchMedia('(min-width: 900px)').matches;
+    const heroMedia = document.getElementById('heroMedia');
+    if (isDesktop && !reduceMotion && heroMedia) {
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                requestAnimationFrame(() => {
+                    const y = window.pageYOffset;
+                    const h = window.innerHeight;
+                    if (y < h) {
+                        const f = y / h;
+                        // Slow parallax on the bg
+                        heroMedia.style.transform = `scale(${1.04 + f * 0.04}) translateY(${y * 0.35}px)`;
+                    }
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }, { passive: true });
+    }
+
+    /* ──────────────────────────────────────────
+       SMOOTH SCROLL
+       ────────────────────────────────────────── */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', function (e) {
+            const id = this.getAttribute('href');
+            if (id === '#') return;
+            const t = document.querySelector(id);
+            if (t) {
+                e.preventDefault();
+                const top = t.getBoundingClientRect().top + window.pageYOffset - 60;
+                window.scrollTo({ top, behavior: 'smooth' });
+            }
+        });
+    });
+
+})();
+</script>
+
+</body>
+</html>
